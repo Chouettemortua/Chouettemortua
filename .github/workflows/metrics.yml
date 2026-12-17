@@ -1,9 +1,8 @@
 name: Metrics
 on:
-  # Met à jour l'image toutes les 12 heures
   schedule: [{cron: "0 */12 * * *"}]
-  # Permet de lancer la mise à jour manuellement
   workflow_dispatch:
+
 jobs:
   github-metrics:
     runs-on: ubuntu-latest
@@ -13,13 +12,8 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
           user: Chouettemortua
           template: classic
-          
-          # 1. On ne garde que l'en-tête (avatar/nom) et l'activité (commits)
           base: header, activity
-        
-          # 2. On ajoute un beau graphique pour tes langages
+
           plugin_languages: yes
-          plugin_languages_limit: 7
-          
-          # 3. Paramètre pour les dépôts privés
-          repositories_affiliations: owner, collaborator, organization_member
+          plugin_languages_limit: 5
+          plugin_languages_indepth: yes
