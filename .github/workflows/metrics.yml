@@ -17,3 +17,4 @@ jobs:
           plugin_languages: yes
           plugin_languages_limit: 5
           plugin_languages_indepth: yes
+          plugin_languages_indepth_custom: pns-si3-ps5/ps5-26-27-projet2-2627-group-9, pns-si3-ps5/ps5-26-27-poker-26-27-fise-group-2
