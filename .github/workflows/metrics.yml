@@ -14,7 +14,12 @@ jobs:
           template: classic
           base: header, activity
 
+          # 1. Rattachement des commits 
+          commits_authoring: Chouettemortua, acciolumos18@gmail.com, roche.ewann@gmail.com, ewann.roche@etu.univ-cotedazur.fr
+
+          # 2. Analyse des langages en mode indepth sur les dépôts privés de l'orga
           plugin_languages: yes
-          plugin_languages_limit: 5
+          plugin_languages_limit: 10
           plugin_languages_indepth: yes
           plugin_languages_indepth_custom: pns-si3-ps5/ps5-26-27-projet2-2627-group-9, pns-si3-ps5/ps5-26-27-poker-26-27-fise-group-2
+          plugin_languages_analysis_timeout: 15
