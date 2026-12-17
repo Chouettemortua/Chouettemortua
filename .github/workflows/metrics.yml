@@ -19,7 +19,7 @@ jobs:
         
           # 2. On ajoute un beau graphique pour tes langages
           plugin_languages: yes
-          plugin_languages_limit: 4
+          plugin_languages_limit: 7
           
           # 3. Paramètre pour les dépôts privés
           repositories_affiliations: owner, collaborator, organization_member
